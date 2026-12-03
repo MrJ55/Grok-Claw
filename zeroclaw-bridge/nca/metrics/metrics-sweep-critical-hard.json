@@ -1,0 +1,9 @@
+{
+  "preset": "critical",
+  "task": "hard",
+  "success": true,
+  "field_hypothesis_count": 2,
+  "field_entropy_proxy": 0.954,
+  "active_cells": 3,
+  "strong_current_links": 1
+}

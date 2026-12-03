@@ -1,0 +1,9 @@
+{
+  "task": "hard2-multierror",
+  "presets": {
+    "ordered": {"full_success": false, "detected_ERR1": true, "detected_ERR2": false, "field_hyps": 5, "entropy": 0.980, "strong_links": 20, "active_cells": 6},
+    "critical": {"full_success": true, "detected_ERR1": true, "detected_ERR2": true, "field_hyps": 6, "entropy": 0.983, "strong_links": 4, "active_cells": 6},
+    "diverse": {"full_success": true, "detected_ERR1": true, "detected_ERR2": true, "field_hyps": 7, "entropy": 0.986, "strong_links": 0, "active_cells": 6}
+  },
+  "notes": "First sweep where parameter regime changes problem-solving outcome (full success vs partial)."
+}

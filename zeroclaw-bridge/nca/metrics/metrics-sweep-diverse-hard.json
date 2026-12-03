@@ -1,0 +1,9 @@
+{
+  "preset": "diverse",
+  "task": "hard",
+  "success": true,
+  "field_hypothesis_count": 6,
+  "field_entropy_proxy": 0.981,
+  "active_cells": 3,
+  "strong_current_links": 0
+}
