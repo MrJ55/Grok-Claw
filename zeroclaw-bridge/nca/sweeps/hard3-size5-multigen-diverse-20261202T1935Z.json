@@ -1,0 +1,7 @@
+{
+  "task": "hard3-size5-multigen-diverse",
+  "regime": "diverse + path-memory",
+  "size5_found_at_gen": 5,
+  "valid_set": [7442, 28658, 148583, 177458, 763442],
+  "notes": "Bohmian path memory + open field produced size-5."
+}

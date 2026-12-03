@@ -1,0 +1,8 @@
+{
+  "task": "hard3-squares",
+  "presets": {
+    "ordered": {"full_success_size3": false, "verified_pairs": 1, "solutions": 0, "field_hyps": 4, "strong_links": 3},
+    "critical": {"full_success_size3": true, "verified_pairs": 1, "solutions": 1, "field_hyps": 5, "strong_links": 2},
+    "diverse": {"full_success_size3": true, "verified_pairs": 3, "solutions": 2, "field_hyps": 6, "strong_links": 0}
+  }
+}

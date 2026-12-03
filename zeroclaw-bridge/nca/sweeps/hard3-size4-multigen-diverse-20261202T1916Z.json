@@ -1,0 +1,7 @@
+{
+  "task": "hard3-size4-multigen-diverse",
+  "regime": "diverse",
+  "size4_found_at_gen": 4,
+  "valid_set": [2, 359, 482, 3362],
+  "notes": "Failed-extension memory + diversity pressure enabled base switch and size-4 completion."
+}

@@ -1,0 +1,8 @@
+{
+  "task": "hard3-size4",
+  "presets": {
+    "ordered": {"size4_success": false, "size3_success": true, "field_hyps": 4, "strong_links": 3},
+    "critical": {"size4_success": false, "size3_success": true, "field_hyps": 4, "strong_links": 3},
+    "diverse": {"size4_success": false, "size3_success": true, "field_hyps": 6, "strong_links": 0}
+  }
+}
