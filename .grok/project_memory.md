@@ -1,0 +1,6 @@
+- Project: Grok + ZeroClaw self-improving agents bridge in sandbox. Durable state under /home/workdir/artifacts/zeroclaw-bridge/ [2026-11-25]
+- Key file for user/future Grok: Instructions.md (also at artifacts/Instructions.md and zeroclaw-bridge/Instructions.md) — contains reseed procedure and research loops [2026-11-25]
+- ZeroClaw configured with OpenCode Go + DeepSeek V4.1 Flash via custom.opencodego provider; agent alias "assistant"; workspace intended to point at Artifacts bridge [2026-11-25]
+- Two active loops: (A) reflection/skill evolution via sops/SOP-reflection-and-skill-evolution.md; (B) living KB on lightweight self-improving agents under knowledge-base/ [2026-11-25]
+- User does not have direct filesystem access to /home/workdir; deliver files via chat download (render_file) [2026-11-25]
+- Next planned: first real reflection cycle on setup work + expand knowledge base [2026-11-25]
