@@ -1,0 +1,17 @@
+{
+  "grid": "3x3",
+  "connectivity": "von_neumann",
+  "description": "4-connected (von Neumann). Graph is bipartite and easily 3-colorable.",
+  "cells": ["c00", "c01", "c02", "c10", "c11", "c12", "c20", "c21", "c22"],
+  "neighbors": {
+    "c00": ["c01", "c10"],
+    "c01": ["c00", "c02", "c11"],
+    "c02": ["c01", "c12"],
+    "c10": ["c00", "c11", "c20"],
+    "c11": ["c01", "c10", "c12", "c21"],
+    "c12": ["c02", "c11", "c22"],
+    "c20": ["c10", "c21"],
+    "c21": ["c11", "c20", "c22"],
+    "c22": ["c12", "c21"]
+  }
+}

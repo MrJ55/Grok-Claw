@@ -1,0 +1,19 @@
+{
+  "description": "Gap-junction gains after field-aware generation-1",
+  "step": "post-gen1-success",
+  "links": {
+    "c00-c01": 0.5,
+    "c00-c10": 0.5,
+    "c01-c02": 0.5,
+    "c01-c11": 0.5,
+    "c02-c12": 0.5,
+    "c10-c11": 0.85,
+    "c10-c20": 0.5,
+    "c11-c12": 0.9,
+    "c11-c21": 0.85,
+    "c12-c22": 0.9,
+    "c20-c21": 0.5,
+    "c21-c22": 0.9
+  },
+  "notes": "On-path links raised after successful repair under field influence."
+}
